@@ -1,0 +1,18 @@
+name: distal-seq
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - samtools=1.22.1
+  - python
+  - conda-forge::svgwrite
+  - conda-forge::r-base
+  - conda-forge::r-optparse
+  - r::r-vcfr
+  - bioconda::bioconductor-genomicranges
+  - perl=5.32.1
+  - bioconda::perl-uri
+  - bowtie2
+  - macs3
+
